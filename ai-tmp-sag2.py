@@ -58,8 +58,18 @@ def run_checked(args: list[str], cwd: Path | None = None) -> None:
 
 def install_engine(engine_root: Path) -> Path:
     scripts = engine_root / "sag2" / "scripts"
+    marker = engine_root / ".ai-tmp-sag2-upstream-sha"
     if (scripts / "sag2.py").is_file():
-        return scripts
+        if marker.is_file() and marker.read_text(encoding="utf-8").strip() == UPSTREAM_SHA:
+            return scripts
+        if (engine_root / ".git").exists():
+            head = subprocess.run(
+                ["git", "-C", str(engine_root), "rev-parse", "HEAD"],
+                capture_output=True, text=True,
+            )
+            if head.returncode == 0 and head.stdout.strip() == UPSTREAM_SHA:
+                marker.write_text(UPSTREAM_SHA + "\n", encoding="utf-8")
+                return scripts
     if shutil.which("git") is None:
         raise RuntimeError("缺少 Git。请安装 Git，或用 --engine-dir 指向 SAG-Benchmark/sag2/scripts。")
 
@@ -93,6 +103,9 @@ def install_engine(engine_root: Path) -> Path:
                 backup = engine_root.with_name(engine_root.name + ".previous-" + str(int(time.time())))
             engine_root.replace(backup)
         staging.replace(engine_root)
+        (engine_root / ".ai-tmp-sag2-upstream-sha").write_text(
+            UPSTREAM_SHA + "\n", encoding="utf-8"
+        )
     except Exception as exc:
         raise RuntimeError(
             "无法自动获取固定版本的 SAG2 官方源码。请先下载 "
