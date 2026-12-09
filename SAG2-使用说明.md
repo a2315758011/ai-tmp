@@ -10,7 +10,7 @@
 - 检索阶段调用配置的 JEV 服务，对候选证据进行判断；被判断的候选片段会发送给该服务。服务商可能收费，费用取决于账户和服务商。
 - 保留现有 30 天清理参考、25MB 单文件限制、顶层文件结构和公开安全红线。SAG2 不负责自动删除文件，也不替代正式仓库。
 
-官方实现：Zleap-AI/SAG-Benchmark/sag2，MIT License。运行时固定拉取上游提交 bb7f82751ba1576219f9d9ebd021128603d130c3，避免随上游变动而产生不可复现的行为。
+官方实现：Zleap-AI/SAG-Benchmark/sag2，MIT License。运行时从 GitHub raw 固定下载上游提交 bb7f82751ba1576219f9d9ebd021128603d130c3，并逐文件校验 SHA256，避免随上游变动或下载损坏而产生不可复现的行为。
 
 ## 2. 检索流程
 
@@ -22,9 +22,9 @@
 
 前置条件：
 - Python 3.11 x64 或更高版本。
-- Git。
+- Git（用于克隆/更新 ai-tmp 本地副本；SAG2 引擎本身通过固定提交的 GitHub raw 文件下载，不依赖 git clone）。
 - Visual Studio C++ Build Tools（x64）。工具会尝试自动定位 vcvars64.bat 并启动编译环境。
-- 能访问 GitHub、PyPI 和 openaipublic.blob.core.windows.net。首次使用会获取官方 SAG2 源码、Python 依赖和 tokenizer 文件。
+- 能访问 raw.githubusercontent.com、PyPI 和 openaipublic.blob.core.windows.net。首次使用会获取官方 SAG2 源码、Python 依赖和 tokenizer 文件。
 
 在本地克隆的 ai-tmp 仓库根目录打开终端：
 
