@@ -4,7 +4,7 @@
 项目：Android Game Autopilot Lab  
 项目 ID：`android-game-autopilot-lab`  
 项目相对路径：`deliverable/android-game-autopilot-lab`（准确绝对路径必须从工作站 PROJECT_REGISTRY 查询）  
-当前正式检查点：Checkpoint 9  
+当前正式检查点：Checkpoint 10  
 任务目标：让红魔 NX669J 手机端《饥荒》自动陪玩真正学会安全拾取物品和砍树，并以游戏状态变化验收。
 
 > 本文件是跨聊天导航摘要，不是项目事实源。接手 AI 必须先恢复正式项目上下文并重新核实实时状态。不要把本文件或旧聊天摘要当作最新运行证据。
@@ -109,3 +109,6 @@
 - 只读运行 `python probe_gameplay_screen.py`，复用项目既有单一 scrcpy-MJPEG 会话：2400x1080、video_available=true，但 screen_mode=unknown、screen_confidence=0.0；`input_sent=false`。探测脚本已在 finally 中关闭会话。
 - 复核结束后无 scrcpy 进程、7183 无监听；未发送任何触控。
 - 当前数据采集仍被 screen_mode=unknown 门禁阻止。不能把未知画面强行作为游戏训练数据，也不能盲点关闭按钮。下一步需先取得可确认的 gameplay 画面，再执行只读采集；如果用户已在手机上处理过弹窗，应重新跑只读探测确认，而不是假设状态已改变。
+
+- 本轮随后通过 `GET http://127.0.0.1:8019/health` 重新确认本地模型服务 HTTP 200，返回 `status=ok`。
+- 正式项目 `STATUS.md`、`CHECKPOINT.md`、`PROJECT_STATE.json`、`PROJECT_MEMORY.md` 已同步本轮结果；当前恢复点为 Checkpoint 10。
