@@ -78,9 +78,13 @@ def install_engine(engine_root: Path) -> Path:
         run_checked(["git", "-C", str(staging), "checkout", "--detach", "FETCH_HEAD"])
         run_checked(["git", "-C", str(staging), "sparse-checkout", "init", "--cone"])
         run_checked([
-            "git", "-C", str(staging), "sparse-checkout", "set",
-            "sag2/scripts", "sag2/LICENSE",
+            "git", "-C", str(staging), "sparse-checkout", "set", "sag2/scripts",
         ])
+        license_result = subprocess.run(
+            ["git", "-C", str(staging), "show", f"{UPSTREAM_SHA}:sag2/LICENSE"],
+            capture_output=True, check=True,
+        )
+        (staging / "sag2" / "LICENSE").write_bytes(license_result.stdout)
         if not (staging / "sag2" / "scripts" / "sag2.py").is_file():
             raise RuntimeError("上游源码检出不完整，缺少 sag2/scripts/sag2.py。")
         if engine_root.exists():
@@ -248,7 +252,8 @@ def scan_repository(repo_root: Path) -> tuple[list[dict], str, list[str]]:
             lower_name = filename.lower()
             if (path.is_symlink() or filename.startswith(".") or filename in SKIP_NAMES
                     or lower_name.startswith((".env.", "secret", "credential", "private"))
-                    or any(mark in lower_name for mark in ("apikey", "api_key", "access_token", "refresh_token"))
+                    or lower_name.startswith(("token", "token_", "token-"))
+                    or any(mark in lower_name for mark in ("apikey", "api_key", "api-key", "access_token", "refresh_token", "_token", "-token"))
                     or path.suffix.lower() in {".pem", ".key", ".p12", ".pfx", ".crt", ".cer"}):
                 skipped.append(rel)
                 continue
