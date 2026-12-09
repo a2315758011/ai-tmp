@@ -100,3 +100,12 @@
 ## 9. 新会话启动提示
 
 请接续项目 `android-game-autopilot-lab`，目标是完成《饥荒》实机安全拾取与砍树。先读取本交接包，再从工作站 PROJECT_REGISTRY 恢复精确项目上下文，检查锁和真实运行状态，复核源码与测试。不要重做已经完成的技能规划器，不要把 76/76 旧测试结果当作本轮结果。当前首要阻塞是缺少饥荒专用检测器/标注数据；按“干净画面采集 → 标注 → held-out 检测评测 → 单写者动作闭环 → 拾取验证 → 砍树验证”推进。任何真实状态未知时保持 inspect，不要盲目触控。
+
+
+## 10. 2026-12-09 新会话恢复后的最新复核
+- 已从 ai-tmp 优先读取本交接包，再恢复工作站精确项目 ID `android-game-autopilot-lab`；工作站资源锁列表为空。
+- 本轮重新执行全量测试：76/76 PASS（1.413s）；`python -m compileall -q autopilot tests` PASS；JSON Schema Draft 2020-12 `check_schema` PASS。
+- 无线 ADB 当前恰好发现一台 NX669J 在线设备；本地 Qwen 服务端口 `127.0.0.1:8019` 可连接。
+- 只读运行 `python probe_gameplay_screen.py`，复用项目既有单一 scrcpy-MJPEG 会话：2400x1080、video_available=true，但 screen_mode=unknown、screen_confidence=0.0；`input_sent=false`。探测脚本已在 finally 中关闭会话。
+- 复核结束后无 scrcpy 进程、7183 无监听；未发送任何触控。
+- 当前数据采集仍被 screen_mode=unknown 门禁阻止。不能把未知画面强行作为游戏训练数据，也不能盲点关闭按钮。下一步需先取得可确认的 gameplay 画面，再执行只读采集；如果用户已在手机上处理过弹窗，应重新跑只读探测确认，而不是假设状态已改变。
