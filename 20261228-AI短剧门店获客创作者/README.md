@@ -29,6 +29,7 @@
 - platform_accounts.csv：跨平台账号去重表
 - evidence.csv：证据台账（E-R2记录已修复为7列结构；缺失原始链接的条目标记待补）
 - progress.json：进度统计
+- unattributed_campaigns.csv：已公开披露但制作方未具名的商业短剧项目，作为反查线索，不计入500个已识别主体
 - research_log.md：研究记录
 
 ## 维护
