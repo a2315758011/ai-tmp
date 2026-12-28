@@ -18,7 +18,7 @@
 | 8 | 7705743672080646729 | 第八集 | 1598s | ✅ 已完成 | [ep8-analysis.md](20261228-yizhaochengming-ep8-analysis.md) | ep8-frames.zip |
 | 9 | 7709780774761732715 | 第九集 | 1604s | ✅ 已完成 | [ep9-analysis.md](ep9-analysis.md) | ep9-frames.zip |
 | 10 | 7714274132145346707 | 第十集修订版 | 1622s | ✅ 已完成 | [ep10-analysis.md](20261228-yizhaochengming-ep10-analysis.md) | ep10-frames.zip |
-| 11 | 7716579581902375807 | 第一季大结局 | 2140s | ⏳ 待拆解（视频已下载） | — | — |
+| 11 | 7716579581902375807 | 第一季大结局 | 2140s | ✅ 已完成 | [finale-analysis.md](20261228-yizhaochengming-finale-analysis.md) | finale-frames.zip |
 | 12 | 7722121822968806244 | 双旦特别篇 | 999s | ✅ 已完成 | [分析稿](https://raw.githubusercontent.com/a2315758011/ai-tmp/main/20261228-AI%E7%9F%AD%E5%89%A7%E9%97%A8%E5%BA%97%E8%8E%B7%E5%AE%A2%E5%88%9B%E4%BD%9C%E8%80%85/20261228-yizhaochengming-xmas-special-analysis.md) | [帧包](https://raw.githubusercontent.com/a2315758011/ai-tmp/main/20261228-AI%E7%9F%AD%E5%89%A7%E9%97%A8%E5%BA%97%E8%8E%B7%E5%AE%A2%E5%88%9B%E4%BD%9C%E8%80%85/xmas-special2-frames.zip) |
 | 13 | 7697136835117485331 | 第一季上部重制版 | 4550s | ⏳ 待拆解（视频已下载） | — | — |
 | 14 | 7711689278656498994 | 第一季中部重制版 | 4431s | ⏳ 待拆解（视频已下载） | — | — |
@@ -40,3 +40,4 @@
 - 抽帧：`ffmpeg -i video.mp4 -vf "fps=1/5,scale=540:-1" frames/f_%03d.jpg`；长合集（>4000s）降密度 fps=1/15 或 1/30。
 - 长合集分析侧重「合集编排逻辑」而非逐帧剧情。
 - 本表随进度更新，每完成一条立即更新上传。
+
