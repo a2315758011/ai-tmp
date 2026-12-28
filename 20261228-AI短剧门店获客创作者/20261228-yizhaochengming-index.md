@@ -12,7 +12,7 @@
 | 2 | 7693124498045091755 | 第四集 | 1026s | ✅ 已完成 | [ep4-analysis.md](20261228-yizhaochengming-ep4-analysis.md) | ep4-frames.zip |
 | 3 | 7695751016026244563 | 第五集 | 1186s | ✅ 已完成 | [ep5-analysis.md](20261228-yizhaochengming-ep5-analysis.md) | ep5-frames.zip |
 | 4 | 7699011535721999721 | 第六集 | 1279s | ✅ 已完成 | [ep6-analysis.md](20261228-yizhaochengming-ep6-analysis.md) | ep6-frames.zip |
-| 5 | 7692037151685250724 | 番外《长夜》 | 139s | ⏳ 待拆解（视频已下载） | — | — |
+| 5 | 7692037151685250724 | 番外《长夜》 | 139s | ✅ 已完成 | [extra-changye-analysis.md](20261228-yizhaochengming-extra-changye-analysis.md) | extra-changye-frames.zip |
 | 6 | 7702109893759237242 | 第七集 | 1725s | ⏳ 待拆解（视频已下载） | — | — |
 | 7 | 7703552864031665131 | 修罗试拍成片 | 153s | ⏳ 待拆解（视频已下载） | — | — |
 | 8 | 7705743672080646729 | 第八集 | 1598s | ⏳ 待拆解（视频已下载） | — | — |
