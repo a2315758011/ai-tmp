@@ -176,6 +176,7 @@ curl -X PUT \
 | C004 于树树 | 灵光（12-28第三轮） | ✅ 已完成 | 20261228-yushushu-weidiaoguan-analysis.md + 20261228-yushushu-weidiaoguan-frames.zip（视频ID 7717300387560131903；playwm 404 改用 play 接口下载；转写404降级字幕帧拆解；LA MER 植入经1秒加密抽帧核验为弱植入，依据为标题话题标签） |
 | C005 雅雅日记 | 灵光（12-28第三轮） | ✅ 已完成 | 20261228-yayariji-man-analysis.md + 20261228-yayariji-man-frames.zip（视频ID 7720670107252313359；playwm 404 改用 play 接口下载；转写404降级字幕帧拆解） |
 | C006 木木言 | 灵光（12-28第三轮） | ✅ 已完成 | 20261228-mumuyan-yeshi-analysis.md + 20261228-mumuyan-yeshi-frames.zip（视频ID 7712814331578174771；playwm 404 改用 play 接口下载；转写404降级字幕帧拆解） |
+| C009 ta的世界 | 灵光（12-28第三轮） | 🔗 链接待补 | 公开检索无抖音视频直链（so.douyin.com 未登录有登录墙、站内搜索后端502、飞瓜页无作品ID、抖音精选无收录、微博转载页无直链）；账号背景已核实（抖音号 Luzhizhi1111，约155.7万粉，飞瓜指数1091，原创古龙系列/AIGC奇幻vlog，报价约7.5万/条），不猜内容 |
 | （其余编号待领） | | | |
 
 > 认领后请更新此表并立即上传本文件（带 sha）。
