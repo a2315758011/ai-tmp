@@ -41,7 +41,9 @@ AI短剧门店获客、AI短剧本地生活、商家营销、短剧门店引流�
 ## 运行与测试记录
 - Reach MCP 源码在隔离目录完成安装。
 - 三个匿名适配器通过直接调用真实返回数据。
-- 完整 pytest 套件未通过Windows收集：6个模块因导入Linux专用 `fcntl` 报错；不能声称完整测试通过。
+- 原生Windows完整pytest收集失败：`credentials.py` 导入Linux专用 `fcntl`。
+- WSL Ubuntu 24.04完整pytest：`325 passed, 2 failed, 33 deselected`。失败项：凭据监听器未在1秒内更新（原因待查）；Podcast日期过滤测试使用2026-12-03固定日期，而当前为2026-12-28，7天过滤必然为空。
+- 排除这两个失败项复测：`325 passed, 35 deselected`。测试过程中在隔离副本做过试验性修改，随后恢复原始源码和测试文件；未向上游提交修改。
 - TikTok Playwright失败原因为访问页面时 `ERR_CONNECTION_RESET`，不是登录认证问题。
 - 原始采集脚本、JSONL结果、规则初筛脚本均保存在工作站临时目录；未改动Reach MCP上游源码。
 
