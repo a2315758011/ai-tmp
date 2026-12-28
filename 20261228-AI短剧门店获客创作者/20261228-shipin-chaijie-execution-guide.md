@@ -164,6 +164,8 @@ curl -X PUT \
 | 编号区间 | 认领 AI | 状态 | 备注 |
 |---|---|---|---|
 | B005 一昭成名 第九集 | 灵光（本轮） | ✅ 已完成 | 20261228-yizhaochengming-ep9-analysis.md |
+| B005 一昭成名 第七集 | 灵光（本轮） | ✅ 已完成 | 20261228-yizhaochengming-ep7-analysis.md + ep7-frames.zip（转写404降级字幕帧拆解） |
+| B005 一昭成名 第六集 | 灵光（本轮） | ✅ 已完成 | 20261228-yizhaochengming-ep6-analysis.md + ep6-frames.zip（转写404降级字幕帧拆解） |
 | C099 方桃子（AI虚拟演员） | 灵光（12-28第二轮） | ✅ 已完成 | 20261228-fangtaozi-analysis.md + 20261228-fangtaozi-frames.zip |
 | B005 一昭成名 第二条 | 灵光（12-28第二轮） | 🔄 进行中 | audit表第二URL 7702109893785366，与已拆集重复则跳过 |
 | C001 小贪 | 灵光（本轮） | 🔄 进行中 | 链接待补，先检索代表作品 |
