@@ -22,7 +22,7 @@
 | 12 | 7722121822968806244 | 双旦特别篇 | 999s | ✅ 已完成 | [分析稿](https://raw.githubusercontent.com/a2315758011/ai-tmp/main/20261228-AI%E7%9F%AD%E5%89%A7%E9%97%A8%E5%BA%97%E8%8E%B7%E5%AE%A2%E5%88%9B%E4%BD%9C%E8%80%85/20261228-yizhaochengming-xmas-special-analysis.md) | [帧包](https://raw.githubusercontent.com/a2315758011/ai-tmp/main/20261228-AI%E7%9F%AD%E5%89%A7%E9%97%A8%E5%BA%97%E8%8E%B7%E5%AE%A2%E5%88%9B%E4%BD%9C%E8%80%85/xmas-special2-frames.zip) |
 | 13 | 7697136835117485331 | 第一季上部重制版 | 4550s | ✅ 已完成 | [part1a-analysis.md](20261228-yizhaochengming-part1a-analysis.md) | part1a-frames.zip |
 | 14 | 7711689278656498994 | 第一季中部重制版 | 4431s | ✅ 已拆解 | [分析](20261228-yizhaochengming-part1b-analysis.md) | [帧包](part1b-frames.zip) |
-| 15 | 7719526541809519899 | 第一季四小时爽看版 | 14225s | ⏳ 待拆解（视频已下载） | — | — |
+| 15 | 7719526541809519899 | 第一季四小时爽看版 | 14225s | ✅ 已完成 | [分析](20261228-yizhaochengming-part4h-analysis.md) / [帧zip](part4h-frames.zip) | 全季合并剪辑：五张角色卡做骨架（许昭/何夕/钱导/陈予安/陈曼），三幕结构+「火」章节卡，反派向总长线伏笔收尾留续季钩子 |
 
 另有 2 条隐藏/删除作品无法获取，不列入拆解。
 
