@@ -14,7 +14,7 @@
 | 4 | 7699011535721999721 | 第六集 | 1279s | ✅ 已完成 | [ep6-analysis.md](20261228-yizhaochengming-ep6-analysis.md) | ep6-frames.zip |
 | 5 | 7692037151685250724 | 番外《长夜》 | 139s | ✅ 已完成 | [extra-changye-analysis.md](20261228-yizhaochengming-extra-changye-analysis.md) | extra-changye-frames.zip |
 | 6 | 7702109893759237242 | 第七集 | 1725s | ⏳ 待拆解（视频已下载） | — | — |
-| 7 | 7703552864031665131 | 修罗试拍成片 | 153s | ⏳ 待拆解（视频已下载） | — | — |
+| 7 | 7703552864031665131 | 修罗试拍成片 | 153s | ✅ 已拆解 | [分析稿](https://raw.githubusercontent.com/a2315758011/ai-tmp/main/20261228-AI%E7%9F%AD%E5%89%A7%E9%97%A8%E5%BA%97%E8%8E%B7%E5%AE%A2%E5%88%9B%E4%BD%9C%E8%80%85/20261228-yizhaochengming-xiuluo-pilot-analysis.md) | [帧包](https://raw.githubusercontent.com/a2315758011/ai-tmp/main/20261228-AI%E7%9F%AD%E5%89%A7%E9%97%A8%E5%BA%97%E8%8E%B7%E5%AE%A2%E5%88%9B%E4%BD%9C%E8%80%85/xiuluo-pilot-frames.zip) |
 | 8 | 7705743672080646729 | 第八集 | 1598s | ⏳ 待拆解（视频已下载） | — | — |
 | 9 | 7709780774761732715 | 第九集 | 1604s | ✅ 已完成 | [ep9-analysis.md](ep9-analysis.md) | ep9-frames.zip |
 | 10 | 7714274132145346707 | 第十集修订版 | 1622s | ⏳ 待拆解（视频已下载） | — | — |
