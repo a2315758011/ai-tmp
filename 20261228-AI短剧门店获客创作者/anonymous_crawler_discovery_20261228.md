@@ -61,3 +61,5 @@ AI短剧门店获客、AI短剧本地生活、商家营销、短剧门店引流�
 - 证据链接：https://www.douyin.com/video/7691987703839067443
 - 监管报道：https://news.66wz.com/system/2026/11/18/105874285.shtml
 - 账号截图：https://www.cmmrmedia.com/UpLoadFile/Files/2026/10/28/192029901dc414f48-9.pdf#page=43
+
+- 方桃子账号ID补充核验：https://ent.sina.cn/2026-08-31/detail-iniqehwz7636161.d.html（新浪转载报道明确账号ID Ftaozi）。
