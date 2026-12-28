@@ -173,6 +173,9 @@ curl -X PUT \
 | C003 萌萌有点怕冷 | 灵光（12-28第三轮） | ✅ 已完成 | 20261228-mengmeng-tandian-analysis.md + 20261228-mengmeng-tandian-frames.zip（实际拆解视频ID 7693923859851281841，认领时误记为 7698851229061261243；转写404降级字幕帧拆解） |
 | C007 有灵村 | 灵光（12-28第三轮） | ✅ 已完成 | 20261228-youlingcun-analysis.md + 20261228-youlingcun-frames.zip（视频ID 7707974877772352822；转写404降级字幕帧拆解） |
 | C011 古卷奇谈 | 灵光（12-28第三轮） | ✅ 已完成 | 20261228-gujuanqitan-analysis.md + 20261228-gujuanqitan-frames.zip（视频ID 7686007428005023018；转写404降级字幕帧拆解） |
+| C004 于树树 | 灵光（12-28第三轮） | ✅ 已完成 | 20261228-yushushu-weidiaoguan-analysis.md + 20261228-yushushu-weidiaoguan-frames.zip（视频ID 7717300387560131903；playwm 404 改用 play 接口下载；转写404降级字幕帧拆解；LA MER 植入经1秒加密抽帧核验为弱植入，依据为标题话题标签） |
+| C005 雅雅日记 | 灵光（12-28第三轮） | ✅ 已完成 | 20261228-yayariji-man-analysis.md + 20261228-yayariji-man-frames.zip（视频ID 7720670107252313359；playwm 404 改用 play 接口下载；转写404降级字幕帧拆解） |
+| C006 木木言 | 灵光（12-28第三轮） | ✅ 已完成 | 20261228-mumuyan-yeshi-analysis.md + 20261228-mumuyan-yeshi-frames.zip（视频ID 7712814331578174771；playwm 404 改用 play 接口下载；转写404降级字幕帧拆解） |
 | （其余编号待领） | | | |
 
 > 认领后请更新此表并立即上传本文件（带 sha）。
