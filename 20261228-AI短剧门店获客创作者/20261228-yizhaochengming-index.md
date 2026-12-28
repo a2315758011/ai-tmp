@@ -20,7 +20,7 @@
 | 10 | 7714274132145346707 | 第十集修订版 | 1622s | ✅ 已完成 | [ep10-analysis.md](20261228-yizhaochengming-ep10-analysis.md) | ep10-frames.zip |
 | 11 | 7716579581902375807 | 第一季大结局 | 2140s | ✅ 已完成 | [finale-analysis.md](20261228-yizhaochengming-finale-analysis.md) | finale-frames.zip |
 | 12 | 7722121822968806244 | 双旦特别篇 | 999s | ✅ 已完成 | [分析稿](https://raw.githubusercontent.com/a2315758011/ai-tmp/main/20261228-AI%E7%9F%AD%E5%89%A7%E9%97%A8%E5%BA%97%E8%8E%B7%E5%AE%A2%E5%88%9B%E4%BD%9C%E8%80%85/20261228-yizhaochengming-xmas-special-analysis.md) | [帧包](https://raw.githubusercontent.com/a2315758011/ai-tmp/main/20261228-AI%E7%9F%AD%E5%89%A7%E9%97%A8%E5%BA%97%E8%8E%B7%E5%AE%A2%E5%88%9B%E4%BD%9C%E8%80%85/xmas-special2-frames.zip) |
-| 13 | 7697136835117485331 | 第一季上部重制版 | 4550s | ⏳ 待拆解（视频已下载） | — | — |
+| 13 | 7697136835117485331 | 第一季上部重制版 | 4550s | ✅ 已完成 | [part1a-analysis.md](20261228-yizhaochengming-part1a-analysis.md) | part1a-frames.zip |
 | 14 | 7711689278656498994 | 第一季中部重制版 | 4431s | ⏳ 待拆解（视频已下载） | — | — |
 | 15 | 7719526541809519899 | 第一季四小时爽看版 | 14225s | ⏳ 待拆解（视频已下载） | — | — |
 
