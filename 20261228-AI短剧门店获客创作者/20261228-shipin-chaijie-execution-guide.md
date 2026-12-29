@@ -211,6 +211,7 @@ curl -X PUT \
 | B021 Seven AI | 灵光（12-29第九轮） | 🔗 链接待补 | 定向搜索仅有36氪报道提及转转55万赞商单，无视频直链，不猜内容 |
 | B022 包罗万象 | 灵光（12-29第九轮） | 🔗 链接待补 | 定向搜索无有效视频直链（仅同类猫meme账号数据），不猜内容 |
 | B007 小火猫meme日记 | 灵光（12-29第九轮并行） | ✅ 已完成 | 20261229-xiaohuomao-shirichaoren-analysis.md + shirichaoren-frames.zip（《十日超人第二季第20集！主人 我可以帮你》147秒；样本为B站镜像 BV19wsd61E9y，非抖音原链；转写接口拒绝，降级字幕帧拆解，29帧全读，台词存在缺口；与已有 xiaohuomao-chaoren/daoshiji/shiri 为同账号不同集，非重复产出） |
+| B009 拾光故事馆 | 灵光（12-29第八轮接续） | ✅ 已完成 | 20261229-yinbaojin-analysis.md + yinbaojin-frames.zip（《银包金》AI原版，105.09秒，21帧全读；样本为微博转载源 m.weibo.cn/detail/5310133158808969，页面标注素材来源@拾光故事馆，非抖音原链；转写接口拒绝，降级字幕帧拆解，台词存在缺口） |
 | （其余编号待领） | | | |
 > 认领后请更新此表并立即上传本文件（带 sha）。
 > 12-29第九轮备注：经对照仓库文件，B007/B008/B010/B013/B014/B017/B020/B023 已有他人轮次产出（xiaohuomao/xiaopeng-dapao/hongtaotao/maoziqi/piaolili/zhuanzhuan/chigedanjuanba/bienaole 等前缀文件），不再重复认领。
