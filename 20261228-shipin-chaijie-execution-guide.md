@@ -215,3 +215,4 @@ curl -X PUT \
 > 认领后请更新此表并立即上传本文件（带 sha）。
 > 12-29第九轮备注：经对照仓库文件，B007/B008/B010/B013/B014/B017/B020/B023 已有他人轮次产出（xiaohuomao/xiaopeng-dapao/hongtaotao/maoziqi/piaolili/zhuanzhuan/chigedanjuanba/bienaole 等前缀文件），不再重复认领。
 
+> 12-29批次8备注：B012 星小满经腾讯视频镜像 vid=x3363bxbi6l（173.4秒）补到直链并完成拆解；仓库已有先传文件 20261229-xiaomanman-sushe-analysis.md + 20261229-xiaomanman-sushe-frames.zip，本批次Agent独立拆解完成后按防撞车规则删除本地副本，以先传为准，认领表状态由「链接待补」更正为「✅ 已完成」。B009/B021/B022/C012/C013/B025/B027/B028 经本批次复核仍无可用直链，维持待补状态。
