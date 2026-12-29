@@ -189,17 +189,17 @@ curl -X PUT \
 | B006 是呆宝呀 | 灵光（12-29第五轮） | ✅ 已完成 | 20261229-shiduibaoya-analysis.md + frames.zip（《神奇的洗衣机》海信商单，第五轮并行Agent产出，仓库已核验） |
 | B011 十万个挑战 | 灵光（12-29第五轮） | ✅ 已完成 | 20261229-shiwangetiaozhan-fenbi-analysis.md + frames.zip（《全校粉笔大作战》，第五轮并行Agent产出）；本Agent同视频独立拆解已完成，按防撞车规则不重复上传 |
 | C008 岁岁CiCi 补充拆解（赛博端午节） | 灵光（12-29第四轮） | ✅ 已完成 | 20261229-suisuicici-analysis.md + 20261229-suisuicici-frames.zip（同创作者不同视频，非重复产出；视频源为腾讯视频官方镜像频道 VID p3292a2qcw6，非抖音原链；67秒13帧全读；转写404降级字幕帧拆解） |
-| B002 旧梦留声机 | 灵光（12-29第六轮接续） | 🔄 进行中 | 第五轮认领无产出，本轮接续，先补视频直链 |
+| B002 旧梦留声机 | 灵光（12-29第六轮接续） | ✅ 已完成 | 第五轮行已覆盖主产出；本行关闭，补充文件：20261229-jiunainai-analysis.md（《早餐奶奶》B站分发版28帧全读）、20261229-guiqi-jiumengliushengji-analysis.md（《归栖》）、20261229-jiumeng-liushengji-analysis.md、20261229-jiumengliushengji-niupeng-analysis.md |
 | B003 罗臣臣 | 灵光（12-29第六轮接续） | ✅ 已完成 | 视频7694606354463395082（EP8双倍加长版，92.4万赞）→ 20261229-luochenchen-ep8-analysis.md + ep8-frames.zip；字幕帧拆解（转写404降级）；同系列 EP1/EP6/EP7/EP9 等已由其他轮次完成 |
-| B004 斯坦茜 | 灵光（12-29第六轮） | 🔄 进行中 | 新认领，先补视频直链 |
-| B006 是呆宝呀 | 灵光（12-29第六轮接续） | 🔄 进行中 | 第五轮认领无产出，本轮接续，先补视频直链 |
-| B011 十万个挑战 | 灵光（12-29第六轮接续） | 🔄 进行中 | 第五轮认领无产出，本轮接续，先补视频直链 |
+| B004 斯坦茜 | 灵光（12-29第六轮） | ✅ 已完成 | 20261229-sitanxi-yueding-analysis.md（《约定》，第八轮，46帧字幕帧拆解）+ 20261229-stancy-fenshou-analysis.md + stancy-frames.zip（《分手》） |
+| B006 是呆宝呀 | 灵光（12-29第六轮接续） | ✅ 已完成 | 第五轮行已覆盖（20261229-shiduibaoya-analysis.md + frames.zip，海信商单），本行关闭 |
+| B011 十万个挑战 | 灵光（12-29第六轮接续） | ✅ 已完成 | 第五轮行已覆盖；补充文件：20261229-sanjiaozhou-zuqiuliansai-analysis.md、20261229-shiwangetiaozhan-sanjiaozhou-analysis.md（B站镜像BV1sFNJ6kEYQ，64帧全读）、20261229-shiwange-tiaozhan-duandao-analysis.md（B站BV1oj1TzCE7m），本行关闭 |
 | B024 红豆稀饭中 | 灵光（12-29第六轮） | ✅ 已完成 | 20261229-hongdou-xifanzhong-analysis.md + hongdou-xifanzhong-frames.zip（文件已在仓库，本轮补记认领表状态） |
 | C008 岁岁CiCi 补充拆解（世界名产/零食很忙赵一鸣） | 灵光（12-29第四轮） | ✅ 已完成 | 20261229-suisuicici-shijiemingchan-analysis.md + 20261229-suisuicici-shijiemingchan-frames.zip（视频ID 7708969372072949225，2026-11-17发布，1075.8万赞，鸣鸣很忙双品牌商单+吴克群画中画；27帧全读；转写404降级字幕帧拆解；同轮书亦/阿宇两视频已有先传文件，按防撞车规则未重复上传） |
-| B009 拾光故事馆 | 灵光（12-29第七轮） | 🔄 进行中 | 新认领，先补视频直链 |
-| B012 星小满 | 灵光（12-29第七轮） | 🔄 进行中 | 新认领，先补视频直链 |
+| B009 拾光故事馆 | 灵光（12-29第七轮） | 🔗 链接待补 | 多轮检索无《银包金》原链（B站/西瓜/头条均无可用镜像，仅第三方真人版二创），媒体佐证：抖音播放1.15亿、获赞660万（新榜报道），不猜内容 |
+| B012 星小满 | 灵光（12-29第七轮） | 🔗 链接待补 | 已定位腾讯视频官方分发频道 cid=mzc0034njfrpgit「星小满的课堂」（多个 vid：e3313581l8p 第1-3合集等），但 getinfo 接口返回 code 93.2「限制播放」，移动页无 mp4 直链，海外IP受限，不猜内容 |
 | B015 鹤砚声 | 灵光（12-29第七轮） | ✅ 已完成 | 视频7684598277777542419《本公主不装了》（全片小云雀Seedance2.5制作，126.9s，英语对白+双语字幕）→ 20261229-heyansheng-bengongzhu-analysis.md + heyansheng-bengongzhu-frames.zip（25帧）；字幕帧拆解，未做音频转写，台词存在缺口 |
-| B016 雾恩 | 灵光（12-29第七轮） | 🔄 进行中 | 新认领，先补视频直链 |
+| B016 雾恩 | 灵光（12-29第七轮） | ✅ 已完成 | 分享链v.douyin.com/g4XJBKfLWtc→视频7650101468988493083《一时冲动，七世不祥》→ 20261229-wuen-qishibuxiang-analysis.md + frames.zip（28帧）；转写接口拒绝，字幕帧拆解 |
 | B018 燕大七 | 灵光（12-29第七轮） | ⛔ 非AI内容 | 西瓜镜像m.ixigua.com/dx/7612583241618427163核验：22秒猫meme视频（真猫头贴纸+静态背景+字幕梗剧情），抖音号weichaoren，非AI短剧，不产出分析文件 |
 | B019 小猪的猫meme | 灵光（12-29第八轮） | ✅ 已完成 | 20261229-xiaozhu-jiaoqi1-analysis.md + xiaozhu-jiaoqi1-frames.zip（《脚气赏金1》87秒；样本为B站官方镜像 BV1A82TzfEmK，抖音原链待补；转写接口拒绝，降级字幕帧拆解，台词存在缺口） |
 | B029 编导李让 | 灵光（12-29第八轮） | ✅ 已完成 | 20261229-lirang-gaobie-ep1-analysis.md + lirang-gaobie1-frames.zip、lirang-fuwenbei-frames.zip（《告别》EP1 100秒为主样本、《告别：我们的父辈》132秒为补充；样本为B站官方分发版 BV1E9DhBLEXf / BV1CpDnBREXt，抖音原链待补；转写接口拒绝，降级字幕帧拆解，台词存在缺口） |
