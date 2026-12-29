@@ -217,6 +217,9 @@ curl -X PUT \
 | B009 拾光故事馆《银包金》腾讯二创解说镜像 | 灵光（12-29第八轮batch3） | ⛔ 重复跳过 | 本轮获取腾讯镜像 vid r3345znw78e（200秒二创解说版，标题注明「素材来源：老师的AI短片《银包金》」）；与已完成的两版《银包金》分析为同一作品，按防撞车规则不重复上传，不覆盖先传文件 |
 | C009 ta的世界《小学门口摆摊卖奶条100重奏》 | 灵光（12-29第八轮前台） | ✅ 已完成 | 20261229-tashijie-naitiao-analysis.md + 20261229-tashijie-naitiao-frames.zip（78.9秒16帧全读；样本为B站官方分发版 BV1dApe6mEr6（约1.8万播放，创作者B站最高），抖音原链待补；音频在线转写分3段成功（整段提交被拒），片尾BGM歌词段不采信已注明；与已完成的萝卜牛腩/酱板奶鸭篇为不同视频，非重复产出） |
 | （其余编号待领） | | | |
+| C074 我的影视（菲菲飞团队） | 灵光（12-29第十轮） | ✅ 已完成 | 《阿黄》经网易镜像 m.163.com/v/video/VDR44SA2V.html（UP主焉春竹搬运版，6:38）拆解 → 20261229-ahuang-feifeifei-analysis.md + 20261229-ahuang-feifeifei-frames.zip（80帧全读）；转写接口拒绝，字幕帧拆解，台词存在缺口；片尾字幕确认编剧/导演/剪辑菲菲飞、AIGC CQchen/方南堂、出品方我的影视；抖音原链未获取，B站BV15dRkB7EtX 412风控 |
+| B031 甲方的奇幻妙想 | 灵光（12-29第十轮） | ✅ 已完成 | B站官方分发版 BV1f79YBtE9f《童年》（170.8万播放）→ 20261229-jiafang-qihuan-miaoxiang-tongnian-analysis.md + 20261229-jiafang-qihuan-miaoxiang-tongnian-frames.zip（22帧）；字幕帧拆解 |
+| E001 圆又圆 | 灵光（12-29第十轮） | ⛔ 非AI内容/非视频创作者 | 头条号卖课型（39元同城IP课），同名抖音号为手势舞博主，主体存疑，不猜内容，不产出分析文件 |
 > 认领后请更新此表并立即上传本文件（带 sha）。
 > 12-29第九轮备注：经对照仓库文件，B007/B008/B010/B013/B014/B017/B020/B023 已有他人轮次产出（xiaohuomao/xiaopeng-dapao/hongtaotao/maoziqi/piaolili/zhuanzhuan/chigedanjuanba/bienaole 等前缀文件），不再重复认领。
 
