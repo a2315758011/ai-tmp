@@ -192,9 +192,9 @@ curl -X PUT \
 | C008 岁岁CiCi 补充拆解（赛博端午节） | 灵光（12-29第四轮） | ✅ 已完成 | 20261229-suisuicici-analysis.md + 20261229-suisuicici-frames.zip（同创作者不同视频，非重复产出；视频源为腾讯视频官方镜像频道 VID p3292a2qcw6，非抖音原链；67秒13帧全读；转写404降级字幕帧拆解） |
 | B002 旧梦留声机 | 灵光（12-29第六轮接续） | 🔄 进行中 | 第五轮认领无产出，本轮接续，先补视频直链 |
 | B003 罗臣臣 | 灵光（12-29第六轮接续） | ✅ 已完成 | 视频7694606354463395082（EP8双倍加长版，92.4万赞）→ 20261229-luochenchen-ep8-analysis.md + ep8-frames.zip；字幕帧拆解（转写404降级）；同系列 EP1/EP6/EP7/EP9 等已由其他轮次完成 |
-| B004 斯坦茜 | 灵光（12-29第六轮） | 🔄 进行中 | 新认领，先补视频直链 |
-| B006 是呆宝呀 | 灵光（12-29第六轮接续） | 🔄 进行中 | 第五轮认领无产出，本轮接续，先补视频直链 |
-| B011 十万个挑战 | 灵光（12-29第六轮接续） | 🔄 进行中 | 第五轮认领无产出，本轮接续，先补视频直链 |
+| B004 斯坦茜 | 灵光（12-29第六轮） | ✅ 已完成 | 20261229-stancy-fenshou-analysis.md + stancy-frames.zip（仓库已核验，12-29第八轮补登） |
+| B006 是呆宝呀 | 灵光（12-29第六轮接续） | ✅ 已完成 | 见第五轮行（12-29第八轮补登，仓库已核验） |
+| B011 十万个挑战 | 灵光（12-29第六轮接续） | ✅ 已完成 | 见第五轮行（12-29第八轮补登，仓库已核验） |
 | B023 别闹了豆刨 | 灵光（12-29第七轮） | ✅ 已完成 | B站 BV1AkNQ6NEFv《法～姥～出～国～》（88秒，13.8万播放）→ 20261229-bienaole-doupao-analysis.md + 20261229-bienaole-doupao-frames.zip（17帧）；转写接口拒绝，字幕帧拆解，台词存在缺口 |
 | B024 红豆稀饭中 | 灵光（12-29第七轮） | ✅ 已完成 | 《我在现代当幽差》EP01（B站 BV17Hgp6XEaR，754.1万播放，8:26；B站API被412风控，经今日头条镜像 video id 7674205981802529324 下载720p）→ 20261229-hongdou-xifanzhong-analysis.md + 20261229-hongdou-xifanzhong-frames.zip（51帧全读）；转写接口拒绝，字幕帧拆解，台词存在缺口 |
 | B021 Seven AI | 灵光（12-29第七轮） | 🔗 链接待补 | 公开检索无视频直链，不猜内容；已核实背景：万粉以下尾部博主，为转转贡献55万赞商单视频（新榜/投资界2026-11-20）；待补直链后拆解 |
@@ -209,6 +209,14 @@ curl -X PUT \
 | B015 鹤砚声 | 灵光（12-29第七轮） | ✅ 已完成 | 视频7684598277777542419《本公主不装了》（全片小云雀Seedance2.5制作，126.9s，英语对白+双语字幕）→ 20261229-heyansheng-bengongzhu-analysis.md + heyansheng-bengongzhu-frames.zip（25帧）；字幕帧拆解，未做音频转写，台词存在缺口 |
 | B016 雾恩 | 灵光（12-29第七轮） | ✅ 已完成 | 分享链v.douyin.com/g4XJBKfLWtc→视频7650101468988493083《一时冲动，七世不祥》（与九鹭非香合作AI古风短剧，麦芽传媒签约，139.96s）→ 20261229-wuen-qishibuxiang-analysis.md + wuen-qishibuxiang-frames.zip（28帧）；转写接口拒绝，字幕帧拆解，台词存在缺口；注：该编号原指向《替嫁反杀手册》为19集腾讯视频镜像（vid=z328551yodl），腾讯接口需签名无法下载，本拆解以实际可获取的抖音作品为准 |
 | B018 燕大七 | 灵光（12-29第七轮） | ⛔ 非AI内容 | 西瓜镜像m.ixigua.com/dx/7612583241618427163核验：22秒猫meme视频（真猫头贴纸+静态背景+字幕梗剧情），抖音号weichaoren，非AI短剧，不产出分析文件 |
+| B007 小火猫meme日记 | 灵光（12-29第八轮补登） | ✅ 已完成 | 仓库已有 20261229-xiaohuomao-chaoren-analysis.md、xiaohuomao-daoshiji-analysis.md、xiaohuomao-shiri-analysis.md 及对应 frames.zip（3条视频，此前认领表漏登记） |
+| B008 小鹏快跑 | 灵光（12-29第八轮补登） | ✅ 已完成 | 仓库已有 20261229-xiaopeng-dapao-analysis.md + frames.zip（此前认领表漏登记） |
+| B010 红桃桃 | 灵光（12-29第八轮补登） | ✅ 已完成 | 仓库已有 20261229-hongtaotao-zhuiguishi-analysis.md + frames.zip（此前认领表漏登记） |
+| B013 猫子柒 | 灵光（12-29第八轮补登） | ✅ 已完成 | 仓库已有 20261229-maoziqi-yuebing-analysis.md + frames.zip（此前认领表漏登记） |
+| B014 飘莉哩 | 灵光（12-29第八轮补登） | ✅ 已完成 | 仓库已有 20261229-piaolili-tanqin-analysis.md + frames.zip（此前认领表漏登记） |
+| B017 转转梦梦猫meme | 灵光（12-29第八轮补登） | ✅ 已完成 | 仓库已有 20261229-zhuanzhuan-mengmengmao-analysis.md + frames.zip（此前认领表漏登记） |
+| B019 小猪的猫meme | 灵光（12-29第八轮补登） | ✅ 已完成 | 仓库已有 20261229-xiaozhu-jiaoqi1-analysis.md + frames.zip（此前认领表漏登记） |
+| B020 吃个蛋卷吧 | 灵光（12-29第八轮补登） | ✅ 已完成 | 仓库已有 20261229-chigedanjuanba-yeye-analysis.md（此前认领表漏登记） |
 | （其余编号待领） | | | |
 > 认领后请更新此表并立即上传本文件（带 sha）。
 
