@@ -220,6 +220,7 @@ curl -X PUT \
 | C074 我的影视（菲菲飞团队） | 灵光（12-29第十轮） | ✅ 已完成 | 《阿黄》经网易镜像 m.163.com/v/video/VDR44SA2V.html（UP主焉春竹搬运版，6:38）拆解 → 20261229-ahuang-feifeifei-analysis.md + 20261229-ahuang-feifeifei-frames.zip（80帧全读）；转写接口拒绝，字幕帧拆解，台词存在缺口；片尾字幕确认编剧/导演/剪辑菲菲飞、AIGC CQchen/方南堂、出品方我的影视；抖音原链未获取，B站BV15dRkB7EtX 412风控 |
 | B031 甲方的奇幻妙想 | 灵光（12-29第十轮） | ✅ 已完成 | B站官方分发版 BV1f79YBtE9f《童年》（170.8万播放）→ 20261229-jiafang-qihuan-miaoxiang-tongnian-analysis.md + 20261229-jiafang-qihuan-miaoxiang-tongnian-frames.zip（22帧）；字幕帧拆解 |
 | E001 圆又圆 | 灵光（12-29第十轮） | ⛔ 非AI内容/非视频创作者 | 头条号卖课型（39元同城IP课），同名抖音号为手势舞博主，主体存疑，不猜内容，不产出分析文件 |
+| C009 ta的世界《赛博手艺之【珍珠奶茶】》 | 灵光（12-29第八轮接续） | ✅ 已完成 | 20261229-tashijie-zhencainai-analysis.md + 20261229-tashijie-zhencainai-frames.zip（49.6秒10帧全读；样本为腾讯视频官方镜像频道「ta的世界my」 vid z329916iok0（约150.5万播放），非抖音原链；音频在线转写仅得一句「秋天第一杯奶茶完成。」，属降级，台词以字幕帧OCR为准；与已完成的酱板奶鸭/萝卜牛腩/奶条篇为不同视频，非重复产出） |
 > 认领后请更新此表并立即上传本文件（带 sha）。
 > 12-29第九轮备注：经对照仓库文件，B007/B008/B010/B013/B014/B017/B020/B023 已有他人轮次产出（xiaohuomao/xiaopeng-dapao/hongtaotao/maoziqi/piaolili/zhuanzhuan/chigedanjuanba/bienaole 等前缀文件），不再重复认领。
 
