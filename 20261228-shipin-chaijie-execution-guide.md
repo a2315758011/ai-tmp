@@ -211,6 +211,8 @@ curl -X PUT \
 | B018 燕大七 | 灵光（12-29第九轮） | ✅ 已完成 | 20261229-yandqi-maomeme-analysis.md + 20261229-yandqi-maomeme-frames.zip（猫meme短剧《带男友去闺蜜家，发现了男友的秘密》24.47秒，视频ID 7612583241618427163，西瓜视频分发版同ID；24帧全读；字幕帧拆解，台词存在缺口；水印weichaoren经飞瓜核实为燕大七本人抖音号） |
 | B021 Seven AI | 灵光（12-29第九轮） | 🔗 链接待补 | 公开检索无法确认「Seven AI」账号与网传韩AI漫剧《seven七》的关联，不猜内容 |
 | B022 包罗万象 | 灵光（12-29第九轮） | 🔗 链接待补 | 公开检索仅成语词典噪音，无有效结果，不猜内容 |
+| B012 星小满 补充拆解（班级篇/食堂篇） | 灵光（12-29第八轮后台） | ✅ 已完成 | 腾讯视频麦芽AI剧场官方分发镜像《星小满的课堂》系列（非抖音原链，vid s3327fuqvlz/g3327tkbqzw）：20261229-xingxiaoman-banji-analysis.md + xingxiaoman-banji-frames.zip（班级篇95秒，19帧全读）、20261229-xingxiaoman-shitang-analysis.md + xingxiaoman-shitang-frames.zip（食堂篇127秒，25帧全读）；与批次8宿舍篇为不同视频，非重复产出；字幕帧拆解，未做音频转写，台词存在缺口 |
+| B004 斯坦茜、B009 拾光故事馆、C001 小贪、C002 李无忧 | 灵光（12-29第八轮后台） | 🔗 链接待补 | 抖音验证码拦截、B站/腾讯/西瓜无AI原片镜像、公开检索无直链，不猜内容；B009腾讯仅有「真人版」非AI原片；待补直链后拆解 |
 | （其余编号待领） | | | |
 > 认领后请更新此表并立即上传本文件（带 sha）。
 > 12-29第九轮备注：经对照仓库文件，B007/B008/B010/B013/B014/B017/B020/B023 已有他人轮次产出（xiaohuomao/xiaopeng-dapao/hongtaotao/maoziqi/piaolili/zhuanzhuan/chigedanjuanba/bienaole 等前缀文件），不再重复认领。
