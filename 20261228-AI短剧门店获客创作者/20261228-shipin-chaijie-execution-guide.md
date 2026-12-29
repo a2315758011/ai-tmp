@@ -189,11 +189,11 @@ curl -X PUT \
 | B006 是呆宝呀 | 灵光（12-29第五轮） | ✅ 已完成 | 20261229-shiduibaoya-analysis.md + frames.zip（《神奇的洗衣机》海信商单，第五轮并行Agent产出，仓库已核验） |
 | B011 十万个挑战 | 灵光（12-29第五轮） | ✅ 已完成 | 20261229-shiwangetiaozhan-fenbi-analysis.md + frames.zip（《全校粉笔大作战》，第五轮并行Agent产出）；本Agent同视频独立拆解已完成，按防撞车规则不重复上传 |
 | C008 岁岁CiCi 补充拆解（赛博端午节） | 灵光（12-29第四轮） | ✅ 已完成 | 20261229-suisuicici-analysis.md + 20261229-suisuicici-frames.zip（同创作者不同视频，非重复产出；视频源为腾讯视频官方镜像频道 VID p3292a2qcw6，非抖音原链；67秒13帧全读；转写404降级字幕帧拆解） |
-| B002 旧梦留声机 | 灵光（12-29第六轮接续） | ✅ 已完成 | 仓库已核验：20261229-guiqi-jiumengliushengji-analysis.md、20261229-jiumengliushengji-niupeng-analysis.md 等多篇（第五轮产出），本轮仅同步状态 |
+| B002 旧梦留声机 | 灵光（12-29第六轮接续） | ✅ 已完成 | 第八轮核验：仓库已有 20261229-guiqi-jiumengliushengji-analysis.md（《归栖》）与 20261229-jiunainai-analysis.md（《早餐奶奶》，B站 BV1kcGQ62ECp 分发版28帧全读），加上第五轮4条，B002 共6条分析，状态更新为已完成 |
 | B003 罗臣臣 | 灵光（12-29第六轮接续） | ✅ 已完成 | 视频7694606354463395082（EP8双倍加长版，92.4万赞）→ 20261229-luochenchen-ep8-analysis.md + ep8-frames.zip；字幕帧拆解（转写404降级）；同系列 EP1/EP6/EP7/EP9 等已由其他轮次完成 |
-| B004 斯坦茜 | 灵光（12-29第六轮） | ✅ 已完成 | 仓库已核验：20261229-sitanxi-yueding-analysis.md、20261229-stancy-fenshou-analysis.md（前轮产出），本轮仅同步状态 |
-| B006 是呆宝呀 | 灵光（12-29第六轮接续） | ✅ 已完成 | 仓库已核验：20261229-shiduibaoya-analysis.md + frames.zip（第五轮产出），本轮仅同步状态 |
-| B011 十万个挑战 | 灵光（12-29第六轮接续） | ✅ 已完成 | 仓库已核验：fenbi/duandao/sanjiaozhou 等多篇（第五轮产出），本轮仅同步状态 |
+| B004 斯坦茜 | 灵光（12-29第六轮） | ✅ 已完成 | 第八轮核验：仓库已有 20261229-sitanxi-yueding-analysis.md（《约定》）与 20261229-stancy-fenshou-analysis.md（《分手》）两条分析，状态更新为已完成 |
+| B006 是呆宝呀 | 灵光（12-29第六轮接续） | ✅ 已完成 | 第八轮核验：仓库已有 20261229-shidaibao-analysis.md（《老洗衣机转过我的青春》，文件名拼音有误但内容为是呆宝呀），加上第五轮《神奇的洗衣机》，共2条分析 |
+| B011 十万个挑战 | 灵光（12-29第六轮接续） | ✅ 已完成 | 第八轮核验：仓库已有 fenbi/duandao/sanjiaozhou/tiaozhan 共4条分析（含《三角洲首届超级足球联赛》），状态更新为已完成 |
 | B023 别闹了豆刨 | 灵光（12-29第七轮） | ✅ 已完成 | B站 BV1AkNQ6NEFv《法～姥～出～国～》（88秒，13.8万播放）→ 20261229-bienaole-doupao-analysis.md + 20261229-bienaole-doupao-frames.zip（17帧）；转写接口拒绝，字幕帧拆解，台词存在缺口 |
 | B024 红豆稀饭中 | 灵光（12-29第七轮） | ✅ 已完成 | 《我在现代当幽差》EP01（B站 BV17Hgp6XEaR，754.1万播放，8:26；B站API被412风控，经今日头条镜像 video id 7674205981802529324 下载720p）→ 20261229-hongdou-xifanzhong-analysis.md + 20261229-hongdou-xifanzhong-frames.zip（51帧全读）；转写接口拒绝，字幕帧拆解，台词存在缺口 |
 | B021 Seven AI | 灵光（12-29第七轮） | 🔗 链接待补 | 公开检索无视频直链，不猜内容；已核实背景：万粉以下尾部博主，为转转贡献55万赞商单视频（新榜/投资界2026-11-20）；待补直链后拆解 |
@@ -208,10 +208,15 @@ curl -X PUT \
 | B015 鹤砚声 | 灵光（12-29第七轮） | ✅ 已完成 | 视频7684598277777542419《本公主不装了》（全片小云雀Seedance2.5制作，126.9s，英语对白+双语字幕）→ 20261229-heyansheng-bengongzhu-analysis.md + heyansheng-bengongzhu-frames.zip（25帧）；字幕帧拆解，未做音频转写，台词存在缺口 |
 | B016 雾恩 | 灵光（12-29第七轮） | ✅ 已完成 | 分享链v.douyin.com/g4XJBKfLWtc→视频7650101468988493083《一时冲动，七世不祥》（与九鹭非香合作AI古风短剧，麦芽传媒签约，139.96s）→ 20261229-wuen-qishibuxiang-analysis.md + wuen-qishibuxiang-frames.zip（28帧）；转写接口拒绝，字幕帧拆解，台词存在缺口；注：该编号原指向《替嫁反杀手册》为19集腾讯视频镜像（vid=z328551yodl），腾讯接口需签名无法下载，本拆解以实际可获取的抖音作品为准 |
 | B018 燕大七 | 灵光（12-29第七轮） | ⛔ 非AI内容 | 西瓜镜像m.ixigua.com/dx/7612583241618427163核验：22秒猫meme视频（真猫头贴纸+静态背景+字幕梗剧情），抖音号weichaoren，非AI短剧，不产出分析文件 |
-| B004 斯坦茜（接续）、B009 拾光故事馆、B012 星小满、C001 小贪、C002 李无忧 | 灵光（12-29第八轮后台） | 🔄 进行中 | 本轮认领，先补视频直链，逐条拆解 |
+| B010 红桃桃 | 灵光（12-29第八轮核验补登） | ✅ 已完成 | 20261229-hongtaotao-zhuiguishi-analysis.md + 20261229-hongtaotao-zhuiguishi-frames.zip（《瑞草学院捉鬼师》第一集，仓库已核验） |
+| B013 猫子柒 | 灵光（12-29第八轮核验补登） | ✅ 已完成 | 20261229-maoziqi-yuebing-analysis.md（《希望你们也可以吃到月饼》） |
+| B014 飘莉哩 | 灵光（12-29第八轮核验补登） | ✅ 已完成 | 20261229-piaolili-tanqin-analysis.md + 20261229-piaolili-tanqin-frames.zip（《飘飘和茉莉·探亲特辑》系列，特辑1+特辑4） |
+| B017 转转梦梦猫meme | 灵光（12-29第八轮核验补登） | ✅ 已完成 | 20261229-zhuanzhuan-mengmengmao-analysis.md + 20261229-zhuanzhuan-mengmengmao-frames.zip（脑瘫儿子猫meme剧情，转转游戏植入） |
+| B019 小猪的猫meme | 灵光（12-29第八轮核验补登） | ✅ 已完成 | 20261229-xiaozhu-jiaoqi1-analysis.md + 20261229-xiaozhu-jiaoqi1-frames.zip（《脚气赏金1》，B站官方镜像，抖音原链未获取） |
+| B020 吃个蛋卷吧 | 灵光（12-29第八轮核验补登） | ✅ 已完成（降级口径） | 20261229-chigedanjuanba-yeye-analysis.md（《爷爷欠我20块》）；视频直链未获取，剧情链来自头条转载文字复述，非逐帧核验，已在文中注明 |
+| B029 编剧李让 | 灵光（12-29第八轮核验补登） | ✅ 已完成 | 20261229-lirang-gaobie-ep1-analysis.md（《告别》系列EP1） |
+| C012 阿岩在异世界觅食 | 灵光（12-29第八轮核验补登） | 📝 账号级拆解已上传，视频直链待补 | 20261229-ayan-yishijie-mishi-analysis.md（基于澎湃新闻湃客与行业拆解文公开报道的账号级拆解，未观看原片，已在文中注明；小红书笔记需xsec_token，直链仍待补） |
+| C013 小爱探店 | 灵光（12-29第八轮核验补登） | 📝 账号级拆解已上传，视频直链待补 | 20261229-xiaoai-tandian-analysis.md（基于飞瓜公开页与账号简介的账号级拆解，未观看具体视频，已在文中注明；作品直链仍待补） |
 | （其余编号待领） | | | |
-| B005 一昭成名 补充拆解（视频7699011535721999721） | 灵光（12-29第八轮并行B） | 🔄 进行中 | audit 表已有直链，下载后核对是否与已有分析重复 |
-| B030 邻北学长 | 灵光（12-29第八轮并行B） | 🔄 进行中 | 尝试补视频直链 |
-| B031 甲方方的奇妙幻想 | 灵光（12-29第八轮并行B） | 🔄 进行中 | 尝试补视频直链 |
 > 认领后请更新此表并立即上传本文件（带 sha）。
 
